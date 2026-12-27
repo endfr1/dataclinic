@@ -1,0 +1,6 @@
+*
+!*.py
+!orders.csv
+!requirements.txt
+!.streamlit/
+!.streamlit/config.toml
