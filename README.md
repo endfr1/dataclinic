@@ -1,4 +1,4 @@
-# DataClinic 2.0
+# DataClinic 2.1
 
 [Interactive sample](https://endfr1.github.io/dataclinic/) · [Example PDF](docs/report.pdf) · [Synthetic orders](orders.csv)
 
@@ -8,7 +8,7 @@ Find questionable CSV records, see the effect of cleanup rules and export a copy
 
 The score is the share of rows with no flags, rounded to one decimal place. Multiple issues on the same row count once. On the synthetic orders, removing duplicates and filling numeric gaps with medians changes the score from 75.0 (186 of 248) to 91.7 (220 of 240). The 20 remaining flagged rows deserve review. A higher score does not establish that imputation is appropriate.
 
-The public demo switches between four precomputed results. Only the local app processes new files. It also exports CSV, JSON and a one-page before/after PDF.
+The public demo shows one square per order. Switch either cleanup rule to see how many orders still need attention. The squares are grouped by outcome, so their positions do not correspond to row numbers. Only the local app processes new files. It also exports CSV, JSON and a one-page before/after PDF.
 
 ## Optional local AI
 
