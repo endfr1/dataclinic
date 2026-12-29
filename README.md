@@ -2,7 +2,7 @@
 
 [Interactive sample](https://endfr1.github.io/dataclinic/) · [Example PDF](docs/report.pdf) · [Synthetic orders](orders.csv)
 
-Find questionable CSV records, see the effect of cleanup rules and export a copy. A Python and pandas audit powers the Streamlit dashboard, Plotly charts and ReportLab PDF.
+Open a CSV, check which rows need attention and compare cleanup rules before saving a copy. The local app uses pandas for checks, Plotly for charts and ReportLab for PDF exports.
 
 ## What changes in the sample?
 
